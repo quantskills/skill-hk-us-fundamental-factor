@@ -1,3 +1,19 @@
+<!-- LIANGSHUYUAN:BADGE:START -->
+<div align="center">
+
+[![量枢院](https://img.shields.io/static/v1?label=%E9%87%8F%E6%9E%A2%E9%99%A2&message=Quant+Pivot+Academy&color=0f172a&style=for-the-badge)](https://lsy.quant789.com/)
+[![期次](https://img.shields.io/static/v1?label=%E6%9C%9F%E6%AC%A1&message=%E9%87%8F%E6%9E%A2%E9%99%A2%E4%BA%8C%E6%9C%9F&color=0e6ba8&style=for-the-badge)](https://github.com/quantskills/LiangShuYuan)
+[![成员](https://img.shields.io/static/v1?label=%E9%87%8F%E6%9E%A2%E9%99%A2%E6%88%90%E5%91%98&message=%F0%9F%8D%80Julie%F0%9F%8D%80&color=d97706&style=for-the-badge)](https://lsy.quant789.com/honors)
+
+**🏛️ 量枢院（Quant Pivot Academy）共创成果** · **量枢院二期（2026年7月）** · 编号 `JUL-38` · 作者：**🍀Julie🍀**
+
+量枢院是 PandaAI 生态中的 AI 量化研究共建社区 · [🏛️ 量枢院官网](https://lsy.quant789.com/) · [🏆 公开荣誉榜](https://lsy.quant789.com/honors) · [📚 全部往期成果](https://github.com/quantskills/LiangShuYuan) · [🌐 三平台策略展厅](https://quantskills.github.io/LiangShuYuan/)
+
+</div>
+
+---
+<!-- LIANGSHUYUAN:BADGE:END -->
+
 # 港美股基本面因子技能 / HK-US Fundamental Factor Skill
 
 一个可复现的 PandaAI 技能，用于构建、审计及验证港股与美股的标准化基本面因子面板。  
