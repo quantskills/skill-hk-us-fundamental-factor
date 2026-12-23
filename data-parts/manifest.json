@@ -1,0 +1,100 @@
+[
+  {
+    "file": "backtest_full/daily_prices.parquet",
+    "size": 29306553,
+    "sha256": "adc508c183148cdcab915939d0a484d1f9b3b3d84050218edf677aa91eb98c04",
+    "parts": [
+      {
+        "file": "daily_prices.parquet.part001",
+        "size": 6291456,
+        "sha256": "cac9ee0ccf3caad496119e2569061993dde957261de118635b4e88c54cc54875"
+      },
+      {
+        "file": "daily_prices.parquet.part002",
+        "size": 6291456,
+        "sha256": "715c54983c57f63d91843d2262c11d36fc4f833223334f0f24b4a5466af5c8bd"
+      },
+      {
+        "file": "daily_prices.parquet.part003",
+        "size": 6291456,
+        "sha256": "23186bf00e08c385aa85818fa32e6e0a2b0f1542cf244e13b74aa969f3f7b76f"
+      },
+      {
+        "file": "daily_prices.parquet.part004",
+        "size": 6291456,
+        "sha256": "f116a526c28931a1f8e704ca0edcb8c462d58064ecc1d4cfb927eccb0bc7a90d"
+      },
+      {
+        "file": "daily_prices.parquet.part005",
+        "size": 4140729,
+        "sha256": "437bc3d88d952fb643b77f9c9fb542ac32c5ffd77e9913c55b0ffc457e59c40b"
+      }
+    ]
+  },
+  {
+    "file": "outputs_full/raw_hk_mktfin.csv",
+    "size": 14373655,
+    "sha256": "1ec0d41ba129760a262215b7bd1506933045ac42d2af413339d9c5b076195f89",
+    "parts": [
+      {
+        "file": "raw_hk_mktfin.csv.part001",
+        "size": 6291456,
+        "sha256": "b012edc2dd31fb4b286e5c8353febd5024e8bf562967886b8a8082ae677b2d31"
+      },
+      {
+        "file": "raw_hk_mktfin.csv.part002",
+        "size": 6291456,
+        "sha256": "8bbfdc3ef9c63c09762e4b6393f7f2b4761ae5bb1549b8d132a7d544991cb878"
+      },
+      {
+        "file": "raw_hk_mktfin.csv.part003",
+        "size": 1790743,
+        "sha256": "acd691f35e1b2424a73db5a01804a24aa9a6d0fc19e6ed43ef85b3e221ad7eb3"
+      }
+    ]
+  },
+  {
+    "file": "outputs_full/raw_us_median.csv",
+    "size": 13951699,
+    "sha256": "456ff208b79ef45c81f2b7f6022184e581b6eeebe6ba826d4a628f26b417102e",
+    "parts": [
+      {
+        "file": "raw_us_median.csv.part001",
+        "size": 6291456,
+        "sha256": "aaf48fec930311b991cd9d0168e72738affd6851663b6c3cd08efb54594f6912"
+      },
+      {
+        "file": "raw_us_median.csv.part002",
+        "size": 6291456,
+        "sha256": "4a81f342aa1c23403651d03026cf03926ce4b2b05421a5e54e49929d3c474eb3"
+      },
+      {
+        "file": "raw_us_median.csv.part003",
+        "size": 1368787,
+        "sha256": "bf21448aa2292552fa59c578a6dee47830c8a07396cbf6a1a9e25342e5036572"
+      }
+    ]
+  },
+  {
+    "file": "outputs_full/raw_us_mktfin.csv",
+    "size": 14789820,
+    "sha256": "d788cb436200ca60535ac6abaafc92afa666fb9dcf98a29faf9214314ec85f4f",
+    "parts": [
+      {
+        "file": "raw_us_mktfin.csv.part001",
+        "size": 6291456,
+        "sha256": "86f9466c33e4628ea1e3a6e9fa581a0e0885d1167c5e3b2b250d9ab2330799d5"
+      },
+      {
+        "file": "raw_us_mktfin.csv.part002",
+        "size": 6291456,
+        "sha256": "ed35000beccd20c46f83dd2e6e825d9b55dd67ec1436f3b48d2d7cb27183a7ec"
+      },
+      {
+        "file": "raw_us_mktfin.csv.part003",
+        "size": 2206908,
+        "sha256": "2b743f2f41fff85aad42e165c4aef3104b056ae2d9962d932aabcb903855393c"
+      }
+    ]
+  }
+]

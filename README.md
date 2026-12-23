@@ -197,5 +197,15 @@ This repository includes full-universe raw extracts, the complete factor panel, 
 
 ## 许可 / License
 
-公开发布前请添加适用的开源许可证。  
+本发行包采用 [GPL-3.0-only](LICENSE)。
 Add the intended open-source license before public distribution.
+
+## 恢复随附数据
+
+首次使用全样本前，在仓库根目录运行 `python restore_data.py`。脚本按清单还原原始路径并校验字节长度与 SHA-256。它保留分卷，遇到同名不同内容的文件会停止。无需联网。
+
+## 发行与维护
+
+本发行包按 [GPL-3.0-only](LICENSE) 分发。第三方依赖和数据仍受各自条款约束。QuantSkills 发布维护者为 [abgyjaguo](https://github.com/abgyjaguo)。
+
+[English](README.en.md) · [Cursor、Claude Code、Codex、Hermes 与 OpenClaw 加载说明](agents/portable-loader.md)

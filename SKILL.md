@@ -1,6 +1,7 @@
 ---
 name: skill-hk-us-fundamental-factor
 description: Build, standardize, compare, and validate multi-factor fundamental panels for Hong Kong and US equities from PandaAI operating, market-financial, industry-median, price-volume, and financial-statement APIs. Use for quality, value, growth, momentum, low-risk, composite-score, percentile-rank, or cross-market stock-screening tasks.
+license: GPL-3.0-only
 ---
 
 # HK-US Standardized Fundamental Factor Panel
@@ -119,3 +120,7 @@ Do not call the task complete unless `harness.py` passes, point-in-time status i
 explicit, requested and eligible universes are both reported, missing data stays
 visible, the S4 bias status is stated, and every historical claim has reproducible
 membership, IC, and return-series files.
+
+## 运行与维护
+
+QuantSkills 发布维护者为 abgyjaguo。请保留完整仓库，按照 [运行说明](agents/portable-loader.md) 使用同一套脚本。数据来源、参数和适用假设见 [项目说明](README.md)。数据缺失、样本选择和交易成本会限制结论的适用范围。仅供研究与教育，使用前请核对数据授权与风险，不构成投资建议。
